@@ -2,6 +2,10 @@
 
 A **real-time desktop simulation** of an air surveillance and interception network, built in C++ with a native Win32 UI. Models radar detection, threat classification, dual Dijkstra routing, and autonomous interception decisions — all rendered live on a custom dashboard.
 
+
+## Screenshot
+<img width="800" alt="Screenshot 2026-04-23 105740" src="https://github.com/user-attachments/assets/831fd27b-b07c-46f9-aef8-c0555dd5a4c0" />
+
 ## Features
 
 - Real-time simulation of **drones, fighter jets, cruise missiles, and ballistic missiles**
