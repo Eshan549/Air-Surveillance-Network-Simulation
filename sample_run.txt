@@ -1,0 +1,15 @@
+Time: 40
+Spawned: 3 Active: 2 Destroyed: 0 Escaped: 0
+
+Recent logs:
+[t=0029] Track T-3 engaged from Base North using Recon (response 6.0 s).
+[t=0029] Track T-3 detected. Comm route latency 17 ms.
+[t=0029] New aerial contact seeded beyond radar perimeter.
+[t=0021] New aerial contact seeded beyond radar perimeter.
+[t=0006] Track T-1 detected. Comm route latency 17 ms.
+[t=0006] New aerial contact seeded beyond radar perimeter.
+[t=0000] System initialized. Surveillance network online.
+
+Rows:
+T-1 | Jet | 90.0 km | Monitoring | -
+T-3 | Drone | 135.9 km | Engaged | Base North / Recon
